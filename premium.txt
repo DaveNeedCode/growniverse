@@ -1,2 +1,5 @@
 # smithgt_
 1269296562966888492|buygems,autoworld,buyvend,fullplat,autoclave
+
+# daengkarlo
+433813128900378625|autoworld

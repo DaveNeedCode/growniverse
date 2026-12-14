@@ -6,3 +6,6 @@
 
 # bilaa
 797514751898681386|fullplat,autoworld
+
+# madaracuy
+1134129208776470619|buyvend

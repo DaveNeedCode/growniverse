@@ -21,3 +21,6 @@
 
 #r4vellovly
 1555591517802864778|autoworld
+
+#DedeWak
+935448145591148544|buygems

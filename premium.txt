@@ -45,3 +45,6 @@
 
 #bomboklap
 860404642176827393|buyvend
+
+#zulfa
+1574635336838029426|autoclave
